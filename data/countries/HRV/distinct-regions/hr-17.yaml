@@ -17,8 +17,6 @@ landmarks:
   - name: Stari Grad Plain (Hvar)
     description: "UNESCO-listed ancient Greek agricultural landscape."
     unescoWorldHeritage: true
-  - name: Krka Waterfalls
-    description: "A national park of cascading waterfalls."
 culturalTraits:
   - "Dalmatian pride and the klapa (a cappella) singing tradition"
   - "Strong maritime identity"

@@ -12,8 +12,6 @@ landmarks:
     description: "Cathedral, National Palace and Central Park."
   - name: Kaminaljuyú
     description: "Ancient Maya ceremonial site within the modern city."
-  - name: Mixco Viejo ruins
-    description: "Post-classic Maya site at the department's edge."
 culturalTraits:
   - "Cosmopolitan capital hub; majority Ladino with growing Kaqchikel/Maya populations; business and government centre"
   - "Contemporary art and gastronomy scene"

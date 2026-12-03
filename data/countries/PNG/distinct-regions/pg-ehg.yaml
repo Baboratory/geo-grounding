@@ -14,8 +14,6 @@ landmarks:
     description: The provincial capital, famous for hosting the annual Goroka Cultural Show and mask/dance festival.
   - name: The Highlands Highway and Coffee Country
     description: The road corridor and coffee-growing highland landscape around Goroka and the Eastern Highlands valleys.
-  - name: The Kaindi and Gamahwa grasslands
-    description: Highland volcanic grass-and-tree savannas of the region.
 culturalTraits:
   - "A highland province famous for its ceremonial mask culture, the bilum weave and the enormous Goroka Cultural Show"
   - "A coffee and highland-agriculture economy built on traditional clan society"

@@ -34,16 +34,7 @@ industries:
 sports:
   - "Football and basketball"
   - "Water sports along the rivers and coast"
-religions:
-  - name: Christianity (Catholic, Protestant, Kimbanguist)
-    percent: 94.0
-    sourceId: wfb-cd
-  - name: Islam
-    percent: 2.0
-    sourceId: wfb-cd
-  - name: Other (indigenous beliefs, none)
-    percent: 4.0
-    sourceId: wfb-cd
+# religions deliberately omitted: no source gives a Kongo Central religious composition (the only candidate, the CIA World Factbook, is national-only).
 entertainment:
   - season: allYear
     items:
@@ -72,11 +63,3 @@ businessRhythm:
   typicalWorkHours: "Offices roughly 08:00-16:30 Monday to Friday; Saturday morning trading is common in markets."
   lunchBreakTiming: "A midday break; lunch is often brought from home or taken at a local restaurant."
   notes: "Port activity follows international shipping schedules; Sunday remains primarily a rest day."
-sources:
-  - id: wfb-cd
-    name: "Congo, Democratic Republic of the — The World Factbook (religion)"
-    publisher: "CIA World Factbook"
-    url: "https://www.cia.gov/the-world-factbook/countries/congo-democratic-republic-of-the/"
-    year: 2014
-    accessedDate: "2026-09-21"
-    note: "This source only reports the DRC's national religious composition; no province-level breakdown for Kongo Central was found, so the figures here reflect the national pattern (2014 estimate: roughly 93-94% Christian, small Muslim and other minorities) rather than a Kongo Central-specific survey."

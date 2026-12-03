@@ -14,7 +14,7 @@ landmarks:
     description: The country's principal museum, housing cultural objects, art and WWII relics.
   - name: Port Moresby Harbour and the Ela Beach Hotel area
     description: The waterfront commercial heart of the capital.
-  - name: Motherwell Museum and the Australian (Bomana) War Cemetery
+  - name: The Australian (Bomana) War Cemetery
     description: Historic sites honoring WWII and the wartime history of Papua.
 culturalTraits:
   - "The political, business and diplomatic heart of the nation, home to the National Capital District"

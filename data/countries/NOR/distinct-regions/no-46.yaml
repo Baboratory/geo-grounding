@@ -16,8 +16,8 @@ landmarks:
   - name: Bryggen (Bergen)
     description: "The Hanseatic harbour wharf, a UNESCO World Heritage site."
     unescoWorldHeritage: true
-  - name: Geirangerfjord and Nærøyfjord
-    description: "The West Norwegian Fjords, a UNESCO natural World Heritage site."
+  - name: Nærøyfjord
+    description: "A narrow fjord in Aurland, part of the West Norwegian Fjords UNESCO natural World Heritage site."
     unescoWorldHeritage: true
   - name: Urnes Stave Church
     description: "The oldest stave church in Norway, UNESCO-listed."

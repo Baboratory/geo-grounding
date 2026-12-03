@@ -44,10 +44,6 @@ sports:
   - "Baseball"
   - "Basketball"
   - "Traditional sailing and canoe races"
-religions:
-  - name: Christianity — Catholic and Protestant
-    percent: 90.0
-    sourceId: religion-factbook-state
 entertainment:
   - season: allYear
     items:
@@ -81,11 +77,3 @@ businessRhythm:
     - sunday
   typicalWorkHours: "Government and shops roughly Mon-Fri; much of Saturday is working and Sunday is a rest day."
   notes: "Small cash-based island economy centered on the Yap proper municipality of Colonia."
-sources:
-  - id: religion-factbook-state
-    name: "CIA World Factbook state-level religion (estimate)"
-    publisher: "CIA World Factbook (archival copy)"
-    url: "https://worldfactbookarchive.org/archive/2024/FM"
-    year: 2010
-    accessedDate: "2026-09-18"
-    note: "State-level religious affiliation is overwhelmingly Christian (largely Protestant and Catholic); figure is an approximation reconciling the national estimate."

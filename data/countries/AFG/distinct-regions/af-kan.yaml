@@ -35,13 +35,7 @@ industries:
 sports:
   - "Buzkashi — the Pashtun horse sport is deeply rooted here"
   - "Cricket and football"
-religions:
-  - name: Islam (Sunni)
-    percent: 98.0
-    sourceId: irf-afg
-  - name: Islam (Shia)
-    percent: 2.0
-    sourceId: irf-afg
+# religions deliberately omitted: no source gives a Kandahar-province religious composition (the only candidate, the US State Dept IRF report, is national-only).
 entertainment:
   - season: allYear
     items:
@@ -74,11 +68,3 @@ businessRhythm:
   typicalWorkHours: "Shops and offices roughly 08:00-16:00 Sunday to Thursday; Friday is the weekly holiday."
   lunchBreakTiming: "A midday break is common; the main meal is often at midday."
   notes: "The climate is intensely hot in summer (often above 40°C), so business activity concentrates in the cooler mornings and evenings."
-sources:
-  - id: irf-afg
-    name: "2022 Report on International Religious Freedom: Afghanistan (religious composition estimates)"
-    publisher: "U.S. Department of State"
-    url: "https://www.state.gov/reports/2022-report-on-international-religious-freedom/afghanistan/"
-    year: 2022
-    accessedDate: "2026-09-21"
-    note: "This source only reports Afghanistan's national religious composition; no province-level breakdown for Kandahar was found, so the figures here reflect the national pattern rather than a Kandahar-specific survey."

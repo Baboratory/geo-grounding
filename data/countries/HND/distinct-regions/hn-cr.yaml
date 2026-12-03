@@ -12,11 +12,8 @@ landmarks:
     description: "The city's main cultural museum."
   - name: Puerto Cortés
     description: "Caribbean port / north-coast shipping hub."
-  - name: Garifuna coastal towns
-    description: "Afro-Caribbean communities along the adjacent Atlántida/Colón shore."
 culturalTraits:
   - "Industrial, commercially-driven 'north coast' identity"
-  - "Garifuna Afro-Caribbean influence on the adjacent coast"
   - "Maquila textiles and agribusiness as the city's economic signature"
 prideOf:
   - "Being the country's economic and manufacturing engine"

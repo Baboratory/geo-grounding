@@ -263,6 +263,53 @@ For each country/region file:
    worth flagging as noise, especially when the unused source is exactly
    the one that would substantiate a classification decision if it were
    linked.
+10. **The country file and its region files must agree** — a claim that is
+    wrong in `data/countries/<ISO3>/distinct-regions/<region>.yaml` is
+    usually wrong in that country's `whole.yaml` too, because both were
+    written from the same note. Every audit and every applied fix is
+    therefore scoped to *both*: `grep` the claim across the whole country
+    directory before you call it fixed. This is not hypothetical. The
+    round-8 remediation removed the addax from
+    `DZA/distinct-regions/sahara.yaml` (the species is extinct in the wild
+    in Algeria) and left the same entry standing in
+    `DZA/distinct-regions/whole.yaml`. The 249 `whole.yaml` files had been
+    outside the scope of every sweep up to round 8; they are in scope from
+    round 09 on.
+
+## Lessons from round 8
+
+Three patterns the round-8 remediation ran into repeatedly. They cost real
+rework, so check for them by habit.
+
+- **A proposed replacement is itself a claim that needs a source.** In
+  round 8 the auditor's replacement was wrong or unsourced in more than a
+  dozen places (a coffee claim for Huíla, "Changamwe" in a source that does
+  not contain it, oritang attributed on a guess). The correct output when a
+  claim is wrong and you have no sourced substitute is **removal plus a
+  statement that you found no replacement** — never a plausible-sounding
+  swap. Trading one unverified claim for another leaves the dataset no
+  better and the next auditor no wiser.
+- **A report frozen at an old commit produces findings that are already
+  moot.** Round 8 was frozen at `a990446`; all of its sweep-04 Nigeria
+  findings landed on zone files that `6d06ad6` had already deleted, and
+  `SS-NB.yaml` had been renamed to `SS-BN.yaml`. Before writing a finding,
+  confirm the path still exists at `HEAD` and say in the report which
+  commit you read.
+- **Line references drift; quote the text instead.** Round 8 cited line
+  19-20 of a Bangladesh file for a Saint Martin's restriction that was
+  actually on the Foy's Lake line, and drifted in two further places. Cite
+  the field and quote the value. A line number is only valid against the
+  frozen commit and is unusable to anyone reading at `HEAD`.
+- **Write up the edit you actually made, not the one you set out to
+  make.** A note to the auditor is calibration data for the next round, so
+  a wrong account of a fix teaches the wrong lesson. Round 8's note
+  reported removing a "Sicilian toad is endemic" entry and an "addax
+  population 30-90 in Niger" figure; neither string has ever existed in the
+  dataset. What was actually removed was `Etna Sicily salamander` from
+  `ITA/distinct-regions/it-82.yaml` and `Addax (critically endangered
+  Saharan antelope)` from `DZA/distinct-regions/sahara.yaml`. Both removals
+  were right; the account of them was not. Quote the before and after
+  strings from the ops file.
 
 ## Severity scale for findings
 

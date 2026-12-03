@@ -28,7 +28,7 @@ traditionalDishes:
       - "Scanian specialties: spettekaka (egg cake), fresh local fruits and vegetables"
   - season: allYear
     items:
-      - "Regional Scanian dishes: e.g. patch bygga (barley porridge) and local produce"
+      - "Regional Scanian dishes and local produce"
 seasonCalendar:
   - season: spring
     months: [3, 4, 5]
@@ -43,4 +43,4 @@ businessRhythm:
     - saturday
     - sunday
   typicalWorkHours: "Standard Swedish office hours; Malmö functions in close symbiosis with Copenhagen work patterns."
-  notes: "Southernmost, one of the most populous counties (~1.43M). Malmo's proximity to Denmark means cross-border commuting is common; Denmark colleagues follow similar Nordic working norms."
+  notes: "Southernmost, one of the most populous counties (~1.43M). Malmö's proximity to Denmark means cross-border commuting is common; Denmark colleagues follow similar Nordic working norms."

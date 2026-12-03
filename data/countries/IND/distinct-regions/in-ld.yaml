@@ -144,10 +144,3 @@ sources:
     year: 2026
     accessedDate: "2026-09-28"
     note: "Malayalam is the principal official language of the territory, with the Mahi/Divehi dialect spoken on Minicoy — context for the region's language usage."
-  - id: ld-tourism
-    name: "Lakshadweep Tourism"
-    publisher: "Department of Tourism, Administration of Union Territory of Lakshadweep"
-    url: "https://samyak.co.in/lakshadweep-tourism/"
-    year: 2026
-    accessedDate: "2026-09-28"
-    note: "Landmarks (Bangaram, Agatti, Kavaratti, Minicoy, Pitti), island cuisine and seasonal highlights."

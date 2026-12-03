@@ -38,16 +38,7 @@ industries:
 sports:
   - "Football and athletics"
   - "Basketball"
-religions:
-  - name: Christianity (Catholic, Protestant, Kimbanguist)
-    percent: 93.0
-    sourceId: wfb-cd
-  - name: Islam
-    percent: 3.0
-    sourceId: wfb-cd
-  - name: Other (indigenous beliefs, none)
-    percent: 4.0
-    sourceId: wfb-cd
+# religions deliberately omitted: no source gives a Nord-Kivu religious composition (the only candidate, the CIA World Factbook, is national-only).
 entertainment:
   - season: allYear
     items:
@@ -76,11 +67,3 @@ businessRhythm:
   typicalWorkHours: "Offices roughly 08:00-16:30 Monday to Friday; markets run through the week and Saturday morning."
   lunchBreakTiming: "A midday break, commonly at home or a local restaurant."
   notes: "The region's economy and daily rhythm are heavily shaped by humanitarian operations and international presence alongside local markets."
-sources:
-  - id: wfb-cd
-    name: "Congo, Democratic Republic of the — The World Factbook (religion)"
-    publisher: "CIA World Factbook"
-    url: "https://www.cia.gov/the-world-factbook/countries/congo-democratic-republic-of-the/"
-    year: 2014
-    accessedDate: "2026-09-21"
-    note: "This source only reports the DRC's national religious composition; no province-level breakdown for Nord-Kivu was found, so the figures here reflect the national pattern (2014 estimate: roughly 93% Christian, small Muslim and other minorities) rather than a Nord-Kivu-specific survey."

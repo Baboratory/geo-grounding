@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
+*.egg-info/
 .venv/
 venv/
 .env
@@ -8,3 +9,19 @@ venv/
 .DS_Store
 /commit-message.txt
 /openrouter-requests.log
+# Editors and AI coding assistants: local settings and state
+.claude/
+CLAUDE.local.md
+.cursor/
+.aider*
+.continue/
+.gemini/
+.opencode/
+.windsurf/
+.roo/
+.kiro/
+.junie/
+.amazonq/
+.vscode/
+.idea/
+.mypy_cache/

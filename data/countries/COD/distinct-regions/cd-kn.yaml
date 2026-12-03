@@ -35,16 +35,7 @@ sports:
   - "Football — Kinshasa's clubs and the national side are passionately followed"
   - "Basketball and athletics"
   - "Dancing is a spectator sport in its own right"
-religions:
-  - name: Christianity (Catholic, Protestant, Kimbanguist)
-    percent: 93.0
-    sourceId: wfb-cd
-  - name: Islam
-    percent: 3.0
-    sourceId: wfb-cd
-  - name: Other (indigenous beliefs, none)
-    percent: 4.0
-    sourceId: wfb-cd
+# religions deliberately omitted: no source gives a Kinshasa religious composition (the only candidate, the CIA World Factbook, is national-only).
 entertainment:
   - season: allYear
     items:
@@ -74,11 +65,3 @@ businessRhythm:
   typicalWorkHours: "Offices roughly 08:00-16:30 Monday to Friday; many businesses open Saturday morning. Sunday is primarily a rest and church day."
   lunchBreakTiming: "A midday break of roughly 12:00-14:00 with lunch often taken at home or a local maquis (street restaurant)."
   notes: "Kinshasa is an intensely energetic, traffic-congested megacity; meetings can start late and relationships drive business far more than the clock."
-sources:
-  - id: wfb-cd
-    name: "Congo, Democratic Republic of the — The World Factbook (religion)"
-    publisher: "CIA World Factbook"
-    url: "https://www.cia.gov/the-world-factbook/countries/congo-democratic-republic-of-the/"
-    year: 2014
-    accessedDate: "2026-09-21"
-    note: "This source only reports the DRC's national religious composition; no province-level breakdown for Kinshasa was found, so the figures here reflect the national pattern (2014 estimate: roughly 93% Christian (Catholic/Protestant/other Christian/Kimbanguist), small Muslim and other minorities) rather than a Kinshasa-specific survey."

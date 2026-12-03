@@ -24,8 +24,6 @@ landmarks:
     description: "Active volcano behind León and the black cone famous for volcano boarding."
   - name: Selva Negra & the Matagalpa coffee highlands
     description: "Historic cloud-forest coffee estates."
-  - name: Somoto Canyon
-    description: "The limestone slot canyon of the Coco River."
 culturalTraits:
   - "León — the 'capital of the spirit': the 1979 revolution, Nicaragua's first university, Rubén Darío, El Güegüense"
   - "El Güegüense masquerade theater and strong Catholic Purísima devotion"
@@ -48,7 +46,7 @@ industries:
   - "Coffee (Matagalpa — a top growing department)"
   - "Sugarcane and energy (bio-ethanol, geothermal)"
   - "Tobacco/cigars and cattle (Segovias corridor)"
-  - "Tourism (León heritage, volcano boarding, Somoto)"
+  - "Tourism (León heritage, volcano boarding)"
   - "Light industry and construction in León city"
 sports:
   - "Baseball"
@@ -63,7 +61,7 @@ entertainment:
   - season: dry
     items:
       - "Semana Santa processions (León's are elaborate)"
-      - "Cerro Negro volcano boarding and Somoto in the dry"
+      - "Cerro Negro volcano boarding in the dry"
       - "Purísima & La Gritería (7-8 Dec)"
   - season: wet
     items:

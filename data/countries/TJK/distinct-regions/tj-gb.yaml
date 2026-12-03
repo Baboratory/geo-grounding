@@ -12,8 +12,6 @@ landmarks:
     description: "One of the world's highest-altitude roads, crossing the Roof of the World."
   - name: Lake Karakul and the eastern Pamir plateau
     description: "High-altitude salt lake and desolate alpine plateau."
-  - name: The Wakhan Corridor
-    description: "A narrow strip between Afghanistan and Tajikistan, rich in ancient Silk Road sites."
 culturalTraits:
   - "The heart of the Pamiri peoples (Shughni, Rushani, Wakhi and other Pamiri languages)"
   - "A small Ismaili Shia community, concentrated here"

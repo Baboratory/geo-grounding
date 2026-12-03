@@ -32,16 +32,7 @@ industries:
 sports:
   - "Football and athletics"
   - "Wrestling and traditional dance"
-religions:
-  - name: Christianity (Catholic, Protestant, Kimbanguist)
-    percent: 93.0
-    sourceId: wfb-cd
-  - name: Islam
-    percent: 2.0
-    sourceId: wfb-cd
-  - name: Other (indigenous beliefs, none)
-    percent: 5.0
-    sourceId: wfb-cd
+# religions deliberately omitted: no source gives a Kasaï Central religious composition (the only candidate, the CIA World Factbook, is national-only).
 entertainment:
   - season: allYear
     items:
@@ -70,11 +61,3 @@ businessRhythm:
   typicalWorkHours: "Offices and markets roughly 08:00-16:30 Monday to Friday; Saturday morning market trading is common."
   lunchBreakTiming: "A midday break, often at home or a local restaurant."
   notes: "Diamond trading has its own informal rhythm; much commerce happens in networks around Kananga and the river towns."
-sources:
-  - id: wfb-cd
-    name: "Congo, Democratic Republic of the — The World Factbook (religion)"
-    publisher: "CIA World Factbook"
-    url: "https://www.cia.gov/the-world-factbook/countries/congo-democratic-republic-of-the/"
-    year: 2014
-    accessedDate: "2026-09-21"
-    note: "This source only reports the DRC's national religious composition; no province-level breakdown for Kasaï Central was found, so the figures here reflect the national pattern (2014 estimate: roughly 93% Christian, small Muslim and other minorities) rather than a Kasaï Central-specific survey."

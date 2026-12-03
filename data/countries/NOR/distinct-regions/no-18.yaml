@@ -15,8 +15,6 @@ landmarks:
   - name: Vegaøyan (Vega archipelago)
     description: "UNESCO cultural landscape of islands and coastal farming."
     unescoWorldHeritage: true
-  - name: The Atlantic Ocean Road (Atlanterhavsveien)
-    description: "An iconic coastal road curving over small islands and bridges."
   - name: Svartisen glacier and Saltstraumen maelstrom
     description: "The largest glacier in mainland Norway and the world's strongest tidal current."
 culturalTraits:
@@ -26,7 +24,6 @@ culturalTraits:
   - "Sami (Lule/South Sami) presence in parts of the county"
 prideOf:
   - "The unmatched Lofoten/Vesterålen scenery and the stockfish (klippfisk/tørrfisk) trade that built European markets"
-  - "The Atlantic Road engineering feat"
   - "Membership at the heart of Norway's Norwegian-Sea maritime culture"
 animals:
   popular:

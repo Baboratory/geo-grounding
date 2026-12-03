@@ -18,7 +18,7 @@ landmarks:
     description: Remote coral atolls and islands, including Kiriwina of the Trobriand group, with a renowned dance culture.
 culturalTraits:
   - "An island province of some 600+ islands with a deep-seafaring heritage and the historic kula ring shell-currency trade"
-  - "Known for the famous Trobriand and Bougainville-rainbow clamp-dancing cultures and cultural exchange"
+  - "Known for the renowned dance culture of the Trobriand Islands and its cultural exchange"
 prideOf:
   - "The kula ring and the great maritime trading history"
   - "The world-class reefs and the resilient climate-vulnerable island communities"
@@ -27,8 +27,7 @@ animals:
     - Green and hawksbill turtles
     - Dugong (protected)
     - Sharks and rays of the reefs
-  unique:
-    - Victoria crowned pigeon
+  unique: []
 industries:
   - Fisheries and aquaculture (beche-de-mer, trochus, tuna)
   - Copra and coconut oil production

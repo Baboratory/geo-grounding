@@ -35,16 +35,7 @@ sports:
   - "Football and cricket"
   - "Buzkashi (a traditional horse-riding sport) in the surrounding plains"
   - "Wrestling and bodybuilding in local clubs"
-religions:
-  - name: Islam (Sunni)
-    percent: 85.0
-    sourceId: irf-afg
-  - name: Islam (Shia)
-    percent: 14.0
-    sourceId: irf-afg
-  - name: Other (Sikh, Hindu, Christian, none)
-    percent: 1.0
-    sourceId: irf-afg
+# religions deliberately omitted: no source gives a Kabul-province religious composition (the only candidate, the US State Dept IRF report, is national-only).
 entertainment:
   - season: allYear
     items:
@@ -78,11 +69,3 @@ businessRhythm:
   typicalWorkHours: "Public-sector offices roughly 08:00-16:00 Sunday to Thursday; shops and bazaars often open later and run into the evening. Friday is the weekly holiday, Thursday is a half-day in many offices."
   lunchBreakTiming: "A midday break is common; lunch is often the main meal of the day, frequently taken at home or at a friend's house."
   notes: "All official business shifts to the weekend on Friday; during Ramadan, working hours are shortened and daytime eating stops."
-sources:
-  - id: irf-afg
-    name: "2022 Report on International Religious Freedom: Afghanistan (religious composition estimates)"
-    publisher: "U.S. Department of State"
-    url: "https://www.state.gov/reports/2022-report-on-international-religious-freedom/afghanistan/"
-    year: 2022
-    accessedDate: "2026-09-21"
-    note: "This source only reports Afghanistan's national religious composition; no province-level breakdown for Kabul was found, so the figures here reflect the national pattern rather than a Kabul-specific survey."

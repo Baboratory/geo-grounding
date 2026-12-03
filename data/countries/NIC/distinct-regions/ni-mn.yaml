@@ -10,10 +10,6 @@ climates:
 landmarks:
   - name: Plaza de la Revolución & the old cathedral ruins
     description: "Symbolic heart of Managua beside Lake Managua (Lago Xolotlán)."
-  - name: Masaya Volcano National Park
-    description: "Active volcano a short drive south with a glowing lava crater."
-  - name: Mombacho volcano & coffee-farm trails
-    description: "Cloud-forested stratovolcano with coffee-finca and canopy tours."
   - name: Mercado Roberto Huembes & Mercado Oriental
     description: "Central America's biggest market district — trade, handicrafts, street food."
   - name: Rubén Darío National Theatre & Puerto Salvador Allende
@@ -24,11 +20,9 @@ culturalTraits:
   - "Baseball fields and strong civic identity in the surrounding villages"
 prideOf:
   - "Seat of government and largest urban centre"
-  - "Masaya Volcano as a city landmark"
   - "The street-food and artisan-market tradition"
 animals:
   popular:
-    - "Jaguar (Masaya/Mombacho)"
     - "White-faced capuchin"
     - "Howler monkey"
   unique:
@@ -38,7 +32,6 @@ industries:
   - "Government and services"
   - "Commerce (Mercado Oriental hub)"
   - "Banking and finance"
-  - "Coffee (Mombacho)"
   - "Manufacturing/maquila on the city edge"
 sports:
   - "Baseball"
@@ -49,7 +42,6 @@ entertainment:
     items:
       - "Baseball, fútbol and basketball leagues"
       - "Markets and artisan shopping"
-      - "Masaya/Mombacho day hikes"
   - season: dry
     items:
       - "Purísima & La Gritería (Dec 7-8) in every barrio"

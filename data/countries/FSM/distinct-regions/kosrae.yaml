@@ -43,10 +43,6 @@ sports:
   - "Baseball"
   - "Basketball"
   - "Volleyball"
-religions:
-  - name: Christianity — Protestant and Catholic
-    percent: 90.0
-    sourceId: religion-factbook-state
 entertainment:
   - season: allYear
     items:
@@ -79,11 +75,3 @@ businessRhythm:
     - sunday
   typicalWorkHours: "Government and shops roughly Mon-Fri; Sunday is a rest day."
   notes: "Tofol is the state capital; the island is small and cash-based."
-sources:
-  - id: religion-factbook-state
-    name: "CIA World Factbook state-level religion (estimate)"
-    publisher: "CIA World Factbook (archival copy)"
-    url: "https://worldfactbookarchive.org/archive/2024/FM"
-    year: 2010
-    accessedDate: "2026-09-18"
-    note: "State-level religious affiliation is overwhelmingly Christian; figure is an approximation reconciling the national estimate."

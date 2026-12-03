@@ -47,10 +47,6 @@ sports:
   - "Basketball"
   - "Soccer"
   - "Outrigger races"
-religions:
-  - name: Christianity — Catholic and Protestant
-    percent: 90.0
-    sourceId: religion-factbook-state
 entertainment:
   - season: allYear
     items:
@@ -84,11 +80,3 @@ businessRhythm:
     - sunday
   typicalWorkHours: "Government and shops roughly Mon-Fri; Sunday is a rest day."
   notes: "National-capital economy; Kolonia and Palikir are the commercial centers."
-sources:
-  - id: religion-factbook-state
-    name: "CIA World Factbook state-level religion (estimate)"
-    publisher: "CIA World Factbook (archival copy)"
-    url: "https://worldfactbookarchive.org/archive/2024/FM"
-    year: 2010
-    accessedDate: "2026-09-18"
-    note: "State-level religious affiliation is overwhelmingly Christian; figure is an approximation reconciling the national estimate."

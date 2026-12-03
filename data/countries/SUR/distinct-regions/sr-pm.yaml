@@ -13,8 +13,6 @@ landmarks:
     unescoWorldHeritage: true
   - name: Waterkant & Independence Square
     description: "The riverside social heart of the capital."
-  - name: Marius Rust & Commewijne plantations
-    description: "Historic plantation district along the Suriname River mouth."
 culturalTraits:
   - "Multi-ethnic capital and economic hub — home to roughly half the population"
   - "Dutch and Sranan Tongo dominant; UNESCO-listed historic centre"

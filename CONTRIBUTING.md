@@ -249,7 +249,8 @@ author, so it still counts as your contribution.
   in exactly one season, no gaps, no overlaps) whenever a region uses any
   season other than `allYear`.
 - **Language codes are ISO 639-3** (`lit`, `fra`, not `lt`, `fr`) everywhere,
-  matching baboratory.com's existing convention for this data format. A
+  because many languages have no two-letter code and ISO 639-3 covers all
+  of them. A
   `data/languages/<code>.yaml` file's internal `code` field must match its
   own filename — the code is both the file's identifier and its content.
 - **`governanceType`/`hasSubdivisions`/`iso3166_2_prefix` must agree.**
@@ -336,6 +337,11 @@ one PR. Read it before you open one.
 - **Check current events.** Renamed cities (Port Blair is Sri Vijaya
   Puram), earthquake or war damage (Antakya 2023, Aleppo 2023), relegated or
   dissolved clubs, closed or collapsed landmarks, festivals that moved.
+- **Date a fact that expires.** If a claim holds only for a season or a
+  year (visitor caps, opening months, closures, a club's division), say so
+  in the text: "as of the 2025-26 season", "closed for restoration as of
+  2026". An undated rule that has expired is a defect; a dated one tells
+  the next reader what to re-check.
 - **Don't fill a gap with something plausible.** Invented places ("Amir
   Chaman" gardens, "Gidan Rufai", "Nagsagga Rock Formation") are worse than
   a shorter list. If you can't source an entry, leave it out.

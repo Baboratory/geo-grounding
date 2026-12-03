@@ -26,8 +26,7 @@ animals:
   popular:
     - "Long-tailed macaque (in suburban parks and forest reserves)"
     - "Planthoppers and monitor lizards in the city's green pockets"
-  unique:
-    - "The rhinoceros hornbill, Sarawak's state bird, is occasionally seen at city zoos and aviaries"
+  unique: []
 industries:
   - "Financial services and banking (including Islamic finance)"
   - "Corporate headquarters and professional services"

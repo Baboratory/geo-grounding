@@ -37,7 +37,7 @@ animals:
     - "Indian bison (gaur)"
   unique:
     - "Four-horned antelope (chausingha, in Betla's dry deciduous forests)"
-    - "Indian giant squirrel (Malabar giant squirrel range)"
+    - "Indian giant squirrel (Ratufa indica centralis, in Dalma Wildlife Sanctuary)"
     - "Blackbuck and sambar in the plateau reserves"
 industries:
   - "Mining (coal, iron ore — Dhanbad, Bokaro) and steel (Jamshedpur/Tata Steel)"
@@ -134,3 +134,10 @@ sources:
     year: 2026
     accessedDate: "2026-09-28"
     note: "Landmarks (Baidyanath Dham, Netarhat, Betla, waterfalls), tribal culture, cuisine and seasonal highlights for Jharkhand."
+  - id: dalma-wildlife-sanctuary
+    name: "Dalma Wildlife Sanctuary"
+    publisher: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Dalma_Wildlife_Sanctuary"
+    year: 2026
+    accessedDate: "2026-12-03"
+    note: "Fauna of Dalma, near Jamshedpur, including the Indian giant squirrel (Ratufa indica, central subspecies) recorded in the May 2022 waterhole census."

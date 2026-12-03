@@ -35,16 +35,7 @@ industries:
 sports:
   - "Buzkashi and horse riding"
   - "Football and cricket"
-religions:
-  - name: Islam (Sunni)
-    percent: 93.0
-    sourceId: irf-afg
-  - name: Islam (Shia)
-    percent: 6.0
-    sourceId: irf-afg
-  - name: Other (Hindu, Sikh, none)
-    percent: 1.0
-    sourceId: irf-afg
+# religions deliberately omitted: no source gives a Balkh-province religious composition (the only candidate, the US State Dept IRF report, is national-only).
 entertainment:
   - season: allYear
     items:
@@ -77,11 +68,3 @@ businessRhythm:
   typicalWorkHours: "Offices and shops roughly 08:00-16:00 Sunday to Thursday; Friday is the weekly holiday."
   lunchBreakTiming: "A midday break is common."
   notes: "Nowruz in late March is an important festive period in this northern, Persian-influenced region."
-sources:
-  - id: irf-afg
-    name: "2022 Report on International Religious Freedom: Afghanistan (religious composition estimates)"
-    publisher: "U.S. Department of State"
-    url: "https://www.state.gov/reports/2022-report-on-international-religious-freedom/afghanistan/"
-    year: 2022
-    accessedDate: "2026-09-21"
-    note: "This source only reports Afghanistan's national religious composition; no province-level breakdown for Balkh was found, so the figures here reflect the national pattern rather than a Balkh-specific survey."
